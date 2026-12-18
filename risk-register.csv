@@ -1,0 +1,7 @@
+ID,Risk,Tur,Ehtimollik,Tasir,Strategiya,Chora,Masul
+R1,TZ o'zgarishi (Scope creep),Talablar,4,5,Kamaytirish,Change Request jarayonini joriy etish va MVP bilan boshlash,PM
+R2,Ma'lumotlar bazasi xavfsizligi,Xavfsizlik,3,5,Kamaytirish,Parollarni xeshlash (bcrypt) va SQL injection'dan himoya,Backend
+R3,Asosiy dasturchining vaqt yetishmasligi,Resurs,3,4,Kamaytirish,Kod-revyu va hujjatlashtirish orqali bilimlarni bo'lishish,Team Lead
+R4,Tashqi hosting/API uzilishi,Texnik,2,4,O'tkazish,Zaxira hosting (fallback) va kunlik backup olish,DevOps
+R5,Interfeysning noqulay chiqishi,Talablar,3,3,Kamaytirish,1-haftada Figma prototipini ustozga ko'rsatish,Frontend
+R6,Kichik dizayn/CSS xatoliklari,Texnik,2,1,Qabul qilish,Asosiy funksiyalar bitgach tuzatish,Frontend
